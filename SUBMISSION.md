@@ -1,11 +1,11 @@
-### 6. `SUBMISSION.md` (Under 800 words — exact PDF template)
+
 
 
 
 Submission Header: Problem 1 - High-Precision Bond Pricing Engine
 Candidate Name: Pranshu Dubey
 Institution & Roll Identifier: VIT Bhopal University | 23BCE11721
-GitHub Repository Link: https://github.com/https://github.com/dubeypranshu446-ui/yubi-challenge-bond-pricing
+GitHub Repository Link: https://github.com/dubeypranshu446-ui/yubi-challenge-bond-pricing
 Target Commit Hash: 0b64f2ea49b81e7fcf600735f7fb48d5d8e741e8
 
 ## 1. Problem Definition
