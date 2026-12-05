@@ -6,7 +6,7 @@ Submission Header: Problem 1 - High-Precision Bond Pricing Engine
 Candidate Name: Pranshu Dubey
 Institution & Roll Identifier: VIT Bhopal University | 23BCE11721
 GitHub Repository Link: https://github.com/https://github.com/dubeypranshu446-ui/yubi-challenge-bond-pricing
-Target Commit Hash: [RUN `git rev-parse HEAD` BEFORE SUBMITTING]
+Target Commit Hash: 0b64f2ea49b81e7fcf600735f7fb48d5d8e741e8
 
 ## 1. Problem Definition
 Fixed-income markets require deterministic, high-precision valuation across heterogeneous term-sheet conventions, day-count rules, and high-throughput portfolios. This project implements a bond pricing engine that generates cash-flow schedules, computes clean/dirty prices and accrued interest, inverts price to Yield-to-Maturity (YTM), calculates risk sensitivities (including yield elasticity), and benchmarks vectorized batch valuation.
